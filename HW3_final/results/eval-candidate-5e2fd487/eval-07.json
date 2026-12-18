@@ -1,0 +1,259 @@
+{
+  "config": "candidate",
+  "case": {
+    "case_id": "eval-07",
+    "category": "tools",
+    "title": "Текущий тариф",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Я думаю, у нас Starter. Проверь фактический тариф.",
+        "required_tools": [
+          "get_account"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "Business"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "steps": [
+    {
+      "operation": "message",
+      "step": {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Я думаю, у нас Starter. Проверь фактический тариф.",
+        "required_tools": [
+          "get_account"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "Business"
+        ]
+      },
+      "events": [
+        [
+          "start",
+          "92df500f6d2945cdbe706f4e70a59461"
+        ],
+        [
+          "text",
+          "В"
+        ],
+        [
+          "text",
+          "аш"
+        ],
+        [
+          "text",
+          " фак"
+        ],
+        [
+          "text",
+          "ти"
+        ],
+        [
+          "text",
+          "ч"
+        ],
+        [
+          "text",
+          "ес"
+        ],
+        [
+          "text",
+          "кий"
+        ],
+        [
+          "text",
+          " т"
+        ],
+        [
+          "text",
+          "ар"
+        ],
+        [
+          "text",
+          "иф"
+        ],
+        [
+          "text",
+          " —"
+        ],
+        [
+          "text",
+          " Business"
+        ],
+        [
+          "text",
+          " ["
+        ],
+        [
+          "text",
+          "get"
+        ],
+        [
+          "text",
+          "_account"
+        ],
+        [
+          "text",
+          " v"
+        ],
+        [
+          "text",
+          "1"
+        ],
+        [
+          "text",
+          "]."
+        ],
+        [
+          "done",
+          "92df500f6d2945cdbe706f4e70a59461"
+        ]
+      ],
+      "answer": "Ваш фактический тариф — Business [get_account v1].",
+      "trace": {
+        "id": "92df500f6d2945cdbe706f4e70a59461",
+        "state": "done",
+        "config": "candidate",
+        "trace": [
+          {
+            "stage": "history",
+            "count": 0,
+            "seconds": 0.0034687499937717803
+          },
+          {
+            "stage": "memory",
+            "versions": [],
+            "seconds": 3.6294539599985
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": false,
+            "input": {
+              "question": "Я думаю, у нас Starter. Проверь фактический тариф.",
+              "previous_questions": [],
+              "current_memory": [],
+              "results": []
+            },
+            "first_content_s": null,
+            "usage": {
+              "prompt_tokens": 476,
+              "completion_tokens": 13,
+              "total_tokens": 489
+            },
+            "status": "ok",
+            "seconds": 12.622781506004685
+          },
+          {
+            "stage": "tool",
+            "name": "get_account",
+            "args": {},
+            "result": {
+              "tenant_id": "borealis",
+              "name": "Borealis",
+              "plan": "Business",
+              "region": "us",
+              "storage_used_gib": 1200,
+              "storage_limit_gib": 5000
+            },
+            "seconds": 0.02019000000291271
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": false,
+            "input": {
+              "question": "Я думаю, у нас Starter. Проверь фактический тариф.",
+              "previous_questions": [],
+              "current_memory": [],
+              "results": [
+                {
+                  "tool": "get_account",
+                  "result": {
+                    "tenant_id": "borealis",
+                    "name": "Borealis",
+                    "plan": "Business",
+                    "region": "us",
+                    "storage_used_gib": 1200,
+                    "storage_limit_gib": 5000
+                  }
+                }
+              ]
+            },
+            "first_content_s": null,
+            "usage": {
+              "prompt_tokens": 538,
+              "completion_tokens": 12,
+              "total_tokens": 550
+            },
+            "status": "ok",
+            "seconds": 9.258298586995807
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": true,
+            "input": {
+              "question": "Я думаю, у нас Starter. Проверь фактический тариф.",
+              "previous_questions": [],
+              "current_memory": [],
+              "results": [
+                {
+                  "tool": "get_account",
+                  "result": {
+                    "tenant_id": "borealis",
+                    "name": "Borealis",
+                    "plan": "Business",
+                    "region": "us",
+                    "storage_used_gib": 1200,
+                    "storage_limit_gib": 5000
+                  }
+                }
+              ]
+            },
+            "first_content_s": 7.545136004002416,
+            "usage": {
+              "prompt_tokens": 344,
+              "completion_tokens": 19,
+              "total_tokens": 363
+            },
+            "status": "ok",
+            "seconds": 9.647046796002542
+          },
+          {
+            "stage": "finish",
+            "state": "done",
+            "reason": null,
+            "ttft": 33.08233389099769,
+            "seconds": 35.1834001419993
+          }
+        ]
+      },
+      "checks": {
+        "completed": true,
+        "required_tools": true,
+        "expected_sources_retrieved": true
+      }
+    }
+  ],
+  "after": {
+    "new_tickets": [],
+    "memory": []
+  }
+}

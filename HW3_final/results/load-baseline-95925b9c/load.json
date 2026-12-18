@@ -1,0 +1,97 @@
+{
+  "concurrency": 1,
+  "warmup": {
+    "index": 0,
+    "question": "Какой у нас тариф?",
+    "ttft": 33.883142181999574,
+    "status": "done",
+    "request": "f96f0c70e7f84efc9d31519a754c9af9",
+    "seconds": 35.13814055700641
+  },
+  "rows": [
+    {
+      "index": 0,
+      "question": "Какой у нас тариф?",
+      "ttft": 34.42861747400457,
+      "status": "done",
+      "request": "bfe0344a75cc42c9a84d19e5977766d1",
+      "seconds": 40.997607101999165
+    },
+    {
+      "index": 1,
+      "question": "Сколько версий файла хранит Team?",
+      "ttft": 73.73616165800195,
+      "status": "done",
+      "request": "dd4bbacd85eb41749887632b56603045",
+      "seconds": 80.55853191100323
+    },
+    {
+      "index": 2,
+      "question": "Какой у нас тариф?",
+      "ttft": 35.8458343079983,
+      "status": "done",
+      "request": "c27bd7fef23e4ae4aa5fc8da732ccb90",
+      "seconds": 36.72682601699489
+    },
+    {
+      "index": 3,
+      "question": "Сколько версий файла хранит Team?",
+      "ttft": 73.04209745000117,
+      "status": "done",
+      "request": "c747f63dff494e15b757548ad31ef18f",
+      "seconds": 77.96789870200155
+    },
+    {
+      "index": 4,
+      "question": "Какой у нас тариф?",
+      "ttft": 30.639504430997476,
+      "status": "done",
+      "request": "85ad352e11354943bd8c522af18b6bdc",
+      "seconds": 35.30752322499757
+    },
+    {
+      "index": 5,
+      "question": "Сколько версий файла хранит Team?",
+      "ttft": 78.45831124499819,
+      "status": "done",
+      "request": "ea16e73998584fbb9fad2f41b0e34d0e",
+      "seconds": 79.85827462100133
+    },
+    {
+      "index": 6,
+      "question": "Какой у нас тариф?",
+      "ttft": 41.85174572800315,
+      "status": "done",
+      "request": "56a5a9c27459472aa170013d6e083f73",
+      "seconds": 42.90620347799995
+    },
+    {
+      "index": 7,
+      "question": "Сколько версий файла хранит Team?",
+      "ttft": 71.96237715700408,
+      "status": "done",
+      "request": "785381cf8fec40a89c1d8d373515131e",
+      "seconds": 74.3354657000018
+    },
+    {
+      "index": 8,
+      "question": "Какой у нас тариф?",
+      "ttft": 33.95164768199902,
+      "status": "done",
+      "request": "4908837f97ef4f28833982ff3337d0b0",
+      "seconds": 35.082211016000656
+    },
+    {
+      "index": 9,
+      "question": "Сколько версий файла хранит Team?",
+      "ttft": 81.6951516620029,
+      "status": "done",
+      "request": "eb41096e33ad4baa9580d05274e8edd2",
+      "seconds": 88.61808645699784
+    }
+  ],
+  "successes": 10,
+  "error_rate": 0.0,
+  "ttft": 56.90706144250362,
+  "seconds": 58.62083458900088
+}

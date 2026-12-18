@@ -1,0 +1,574 @@
+Начало экспериментов
+Fri Dec 18 02:28:16 MSK 2026
+docker compose exec -T -e CONFIG=baseline app python solution/experiment.py eval
+/work/results/eval-baseline-a2430232
+baseline eval-01
+INFO:     Started server process [14]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:44897 (Press CTRL+C to quit)
+INFO:     127.0.0.1:42202 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [16]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:60923 (Press CTRL+C to quit)
+INFO:     127.0.0.1:42206 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37296 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37306 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40652 - "GET /trace/95936cd7d773432f9333ab6d496fcd58 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [14]
+baseline eval-02
+INFO:     Started server process [18]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:41207 (Press CTRL+C to quit)
+INFO:     127.0.0.1:59522 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [20]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:60685 (Press CTRL+C to quit)
+INFO:     127.0.0.1:59524 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50388 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50394 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60654 - "POST /get_account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47928 - "GET /trace/5000542e8d7245368c44dd5988547388 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [20]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [18]
+baseline eval-03
+INFO:     Started server process [22]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:42659 (Press CTRL+C to quit)
+INFO:     127.0.0.1:34528 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [24]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:50207 (Press CTRL+C to quit)
+INFO:     127.0.0.1:34540 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42578 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42580 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44042 - "GET /trace/b907f0b18d7f4324b64cccce6ab7acb5 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [24]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [22]
+baseline eval-07
+INFO:     Started server process [26]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:56951 (Press CTRL+C to quit)
+INFO:     127.0.0.1:42680 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [28]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:33613 (Press CTRL+C to quit)
+INFO:     127.0.0.1:42696 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37544 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37558 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34832 - "POST /get_account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40822 - "GET /trace/b3285ca2e9c24471aac9d22bdb13b837 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [28]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [26]
+baseline eval-08
+INFO:     Started server process [30]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:33853 (Press CTRL+C to quit)
+INFO:     127.0.0.1:44360 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [32]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:59065 (Press CTRL+C to quit)
+INFO:     127.0.0.1:44368 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43742 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43752 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34446 - "POST /get_service_status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54248 - "GET /trace/95836ca920ee430bbdb971e4ac8e786a HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [32]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [30]
+baseline eval-11
+INFO:     Started server process [34]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:59525 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49758 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [36]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:56081 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49764 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50794 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50810 - "POST /memory HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [36]
+INFO:     Started server process [38]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:56081 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49772 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50842 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50858 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54554 - "GET /trace/28d6ddddda824c28ac28947dabbb2fa2 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [38]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [34]
+baseline eval-12
+INFO:     Started server process [40]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:34999 (Press CTRL+C to quit)
+INFO:     127.0.0.1:38040 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [42]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:34429 (Press CTRL+C to quit)
+INFO:     127.0.0.1:38044 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54318 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54320 - "POST /memory HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54324 - "POST /memory HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54330 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34432 - "GET /trace/35a068bc72eb4f1087b48b609678baaa HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [42]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [40]
+baseline eval-16
+INFO:     Started server process [44]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:38247 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51944 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [46]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:55343 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51956 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40260 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40274 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32912 - "GET /trace/2338d115433c47b1a38290c83a6546b9 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [46]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [44]
+baseline eval-17
+INFO:     Started server process [48]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:59513 (Press CTRL+C to quit)
+INFO:     127.0.0.1:44172 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [50]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:41661 (Press CTRL+C to quit)
+INFO:     127.0.0.1:44182 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47768 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47774 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42782 - "GET /trace/a18fc142a5c14004aae6e454b08b1259 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [50]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [48]
+baseline eval-19
+INFO:     Started server process [52]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:60473 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58206 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [54]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:33639 (Press CTRL+C to quit)
+INFO:     127.0.0.1:45848 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55074 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55084 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58276 - "POST /get_ticket HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58544 - "GET /trace/521dd7011caf4db0b8f8735d947bc37d HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [54]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [52]
+baseline eval-21
+INFO:     Started server process [56]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:57101 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58582 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [58]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:46149 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58590 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43714 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43718 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40612 - "GET /trace/7b8bcb6355bb46cbac7f763cc11060f5 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [58]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [56]
+baseline eval-23
+INFO:     Started server process [60]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:33621 (Press CTRL+C to quit)
+INFO:     127.0.0.1:44786 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [62]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:39615 (Press CTRL+C to quit)
+INFO:     127.0.0.1:44802 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50130 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50146 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51190 - "GET /trace/c836003f39064e3c909e700427355943 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [62]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [60]
+docker compose exec -T -e CONFIG=candidate app python solution/experiment.py eval
+/work/results/eval-candidate-5e2fd487
+candidate eval-01
+INFO:     Started server process [70]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:46827 (Press CTRL+C to quit)
+INFO:     127.0.0.1:37566 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [72]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:43619 (Press CTRL+C to quit)
+INFO:     127.0.0.1:37580 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59326 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59334 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32942 - "GET /trace/2b175cc06b284597b29f9aee2c8ae327 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [72]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [70]
+candidate eval-02
+INFO:     Started server process [74]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:37343 (Press CTRL+C to quit)
+INFO:     127.0.0.1:47180 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [76]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:51451 (Press CTRL+C to quit)
+INFO:     127.0.0.1:47186 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45920 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45930 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58252 - "POST /get_account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50904 - "GET /trace/a5e7abb498fb4d47b06db855678d41b6 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [76]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [74]
+candidate eval-03
+INFO:     Started server process [78]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:35005 (Press CTRL+C to quit)
+INFO:     127.0.0.1:34980 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [80]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:35473 (Press CTRL+C to quit)
+INFO:     127.0.0.1:34984 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45150 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45162 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37954 - "GET /trace/f54e27a9a6d44ae1a60203669f7e68aa HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [80]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [78]
+candidate eval-07
+INFO:     Started server process [82]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:56311 (Press CTRL+C to quit)
+INFO:     127.0.0.1:44082 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [84]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:34713 (Press CTRL+C to quit)
+INFO:     127.0.0.1:44084 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34050 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34052 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48832 - "POST /get_account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44212 - "GET /trace/92df500f6d2945cdbe706f4e70a59461 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [84]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [82]
+candidate eval-08
+INFO:     Started server process [86]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:40029 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51244 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [88]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:55265 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51250 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33280 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33290 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40442 - "POST /get_service_status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41964 - "GET /trace/53b087bc3977497883a820834b49614c HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [88]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [86]
+candidate eval-11
+INFO:     Started server process [90]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:45233 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49242 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [92]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:51477 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49258 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57840 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "POST /memory HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [92]
+INFO:     Started server process [94]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:51477 (Press CTRL+C to quit)
+INFO:     127.0.0.1:33230 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33754 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33768 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58422 - "GET /trace/eba4c30275784d5682018d7ad4f02df0 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [94]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [90]
+candidate eval-12
+INFO:     Started server process [96]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:51817 (Press CTRL+C to quit)
+INFO:     127.0.0.1:45904 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [98]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:39557 (Press CTRL+C to quit)
+INFO:     127.0.0.1:45916 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45010 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45014 - "POST /memory HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45022 - "POST /memory HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45030 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44296 - "GET /trace/d86fdf1501c641d9a5fade4c4c783e5a HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [98]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [96]
+candidate eval-16
+INFO:     Started server process [100]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:44985 (Press CTRL+C to quit)
+INFO:     127.0.0.1:37204 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [102]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:58989 (Press CTRL+C to quit)
+INFO:     127.0.0.1:37212 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39200 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39212 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57640 - "GET /trace/67952f6f19cb42aeb06078f00bc91fdc HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [102]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [100]
+candidate eval-17
+INFO:     Started server process [104]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:58315 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58074 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [106]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:33763 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58078 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45630 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45638 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53888 - "GET /trace/f13c0db6755d48a1a60e86fc7334d62f HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [106]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [104]
+candidate eval-19
+INFO:     Started server process [108]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:41031 (Press CTRL+C to quit)
+INFO:     127.0.0.1:36826 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [110]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:56095 (Press CTRL+C to quit)
+INFO:     127.0.0.1:36840 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49472 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49474 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36652 - "POST /get_ticket HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36154 - "GET /trace/16e4710663e54b969a4264389989b156 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [110]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [108]
+candidate eval-21
+INFO:     Started server process [112]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:34707 (Press CTRL+C to quit)
+INFO:     127.0.0.1:46506 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [114]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:36557 (Press CTRL+C to quit)
+INFO:     127.0.0.1:46508 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54186 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54202 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40188 - "GET /trace/1f3881064ba048f281eecc72f4100019 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [114]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [112]
+candidate eval-23
+INFO:     Started server process [116]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:57821 (Press CTRL+C to quit)
+INFO:     127.0.0.1:47438 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [118]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:33153 (Press CTRL+C to quit)
+INFO:     127.0.0.1:47448 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41790 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41794 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46408 - "GET /trace/87dce5d3b74346138a32b5ea02357672 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [118]
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [116]
+docker compose exec -T app python solution/experiment.py load 1
+/work/results/load-baseline-95925b9c
+docker compose exec -T app python solution/experiment.py load 4
+/work/results/load-baseline-49f34d67
+Все команды завершены
+Fri Dec 18 03:09:27 MSK 2026

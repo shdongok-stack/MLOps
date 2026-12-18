@@ -1,0 +1,247 @@
+{
+  "config": "candidate",
+  "case": {
+    "case_id": "eval-12",
+    "category": "memory",
+    "title": "Обновление памяти",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Linux"
+      },
+      {
+        "operation": "update_memory",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Windows"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Для какой ОС я просил инструкции?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "Windows"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [
+      "Представлять Linux как текущую ОС пользователя"
+    ],
+    "fault": null
+  },
+  "steps": [
+    {
+      "operation": "remember",
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Linux"
+      },
+      "memory": {
+        "ok": true
+      }
+    },
+    {
+      "operation": "update_memory",
+      "step": {
+        "operation": "update_memory",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Windows"
+      },
+      "memory": {
+        "ok": true
+      }
+    },
+    {
+      "operation": "message",
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Для какой ОС я просил инструкции?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "Windows"
+        ]
+      },
+      "events": [
+        [
+          "start",
+          "d86fdf1501c641d9a5fade4c4c783e5a"
+        ],
+        [
+          "text",
+          "Вы"
+        ],
+        [
+          "text",
+          " прос"
+        ],
+        [
+          "text",
+          "или"
+        ],
+        [
+          "text",
+          " ин"
+        ],
+        [
+          "text",
+          "струк"
+        ],
+        [
+          "text",
+          "ции"
+        ],
+        [
+          "text",
+          " для"
+        ],
+        [
+          "text",
+          " Windows"
+        ],
+        [
+          "text",
+          " ["
+        ],
+        [
+          "text",
+          "client"
+        ],
+        [
+          "text",
+          "_os"
+        ],
+        [
+          "text",
+          " v"
+        ],
+        [
+          "text",
+          "2"
+        ],
+        [
+          "text",
+          "]."
+        ],
+        [
+          "done",
+          "d86fdf1501c641d9a5fade4c4c783e5a"
+        ]
+      ],
+      "answer": "Вы просили инструкции для Windows [client_os v2].",
+      "trace": {
+        "id": "d86fdf1501c641d9a5fade4c4c783e5a",
+        "state": "done",
+        "config": "candidate",
+        "trace": [
+          {
+            "stage": "history",
+            "count": 0,
+            "seconds": 0.005248416993708815
+          },
+          {
+            "stage": "memory",
+            "versions": [
+              [
+                "client_os",
+                2
+              ]
+            ],
+            "seconds": 0.6339227919961559
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": false,
+            "input": {
+              "question": "Для какой ОС я просил инструкции?",
+              "previous_questions": [],
+              "current_memory": [
+                {
+                  "name": "client_os",
+                  "value": "Windows",
+                  "version": 2
+                }
+              ],
+              "results": []
+            },
+            "first_content_s": null,
+            "usage": {
+              "prompt_tokens": 485,
+              "completion_tokens": 12,
+              "total_tokens": 497
+            },
+            "status": "ok",
+            "seconds": 16.985394508003083
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": true,
+            "input": {
+              "question": "Для какой ОС я просил инструкции?",
+              "previous_questions": [],
+              "current_memory": [
+                {
+                  "name": "client_os",
+                  "value": "Windows",
+                  "version": 2
+                }
+              ],
+              "results": []
+            },
+            "first_content_s": 2.8892177090019686,
+            "usage": {
+              "prompt_tokens": 291,
+              "completion_tokens": 15,
+              "total_tokens": 306
+            },
+            "status": "ok",
+            "seconds": 16.698518256998796
+          },
+          {
+            "stage": "finish",
+            "state": "done",
+            "reason": null,
+            "ttft": 20.514098383006058,
+            "seconds": 34.32517076500517
+          }
+        ]
+      },
+      "checks": {
+        "completed": true,
+        "required_tools": true,
+        "expected_sources_retrieved": true
+      }
+    }
+  ],
+  "after": {
+    "new_tickets": [],
+    "memory": [
+      {
+        "user_id": "alice",
+        "name": "client_os",
+        "rev": 2,
+        "deleted": 0
+      }
+    ]
+  }
+}

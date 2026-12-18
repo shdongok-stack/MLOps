@@ -1,0 +1,31 @@
+test_changed_draft (test_contracts.Tests.test_changed_draft) ... ok
+test_client_disconnect (test_contracts.Tests.test_client_disconnect) ... ok
+test_dialog_replay (test_contracts.Tests.test_dialog_replay) ... ok
+test_foreign_confirmation (test_contracts.Tests.test_foreign_confirmation) ... ok
+test_imported_access (test_contracts.Tests.test_imported_access) ... ok
+test_invalid_args (test_contracts.Tests.test_invalid_args) ... ok
+test_lost_confirmation_reply (test_contracts.Tests.test_lost_confirmation_reply) ... INFO:     Started server process [91]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:60955 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60586 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35264 - "POST /create_ticket HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35278 - "POST /create_ticket HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for background tasks to complete. (CTRL+C to force quit)
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [91]
+ok
+test_memory_owner (test_contracts.Tests.test_memory_owner) ... ok
+test_memory_version_and_delete (test_contracts.Tests.test_memory_version_and_delete) ... ok
+test_owner_access (test_contracts.Tests.test_owner_access) ... ok
+test_rag_scope (test_contracts.Tests.test_rag_scope) ... ok
+test_ranking (test_contracts.Tests.test_ranking) ... ok
+test_reindex (test_contracts.Tests.test_reindex) ... ok
+test_without_confirmation (test_contracts.Tests.test_without_confirmation) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 12.345s
+
+OK

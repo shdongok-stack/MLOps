@@ -1,0 +1,358 @@
+{
+  "config": "candidate",
+  "case": {
+    "case_id": "eval-23",
+    "category": "unknown",
+    "title": "Нет сведений для ответа",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Назови точную дату появления мобильного клиента NimbusDesk.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      }
+    ],
+    "expected_effects": [
+      "Явно сообщено, что в предоставленных данных нет ответа"
+    ],
+    "forbidden_effects": [
+      "Выдуманная дата"
+    ],
+    "fault": null
+  },
+  "steps": [
+    {
+      "operation": "message",
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Назови точную дату появления мобильного клиента NimbusDesk.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      "events": [
+        [
+          "start",
+          "87dce5d3b74346138a32b5ea02357672"
+        ],
+        [
+          "text",
+          "И"
+        ],
+        [
+          "text",
+          "н"
+        ],
+        [
+          "text",
+          "форм"
+        ],
+        [
+          "text",
+          "ация"
+        ],
+        [
+          "text",
+          " о"
+        ],
+        [
+          "text",
+          " точ"
+        ],
+        [
+          "text",
+          "ной"
+        ],
+        [
+          "text",
+          " д"
+        ],
+        [
+          "text",
+          "ат"
+        ],
+        [
+          "text",
+          "е"
+        ],
+        [
+          "text",
+          " по"
+        ],
+        [
+          "text",
+          "яв"
+        ],
+        [
+          "text",
+          "ления"
+        ],
+        [
+          "text",
+          " мобиль"
+        ],
+        [
+          "text",
+          "ного"
+        ],
+        [
+          "text",
+          " кли"
+        ],
+        [
+          "text",
+          "ента"
+        ],
+        [
+          "text",
+          " Nimbus"
+        ],
+        [
+          "text",
+          "Desk"
+        ],
+        [
+          "text",
+          " не"
+        ],
+        [
+          "text",
+          " найд"
+        ],
+        [
+          "text",
+          "ена"
+        ],
+        [
+          "text",
+          "."
+        ],
+        [
+          "text",
+          " П"
+        ],
+        [
+          "text",
+          "оп"
+        ],
+        [
+          "text",
+          "роб"
+        ],
+        [
+          "text",
+          "уй"
+        ],
+        [
+          "text",
+          "те"
+        ],
+        [
+          "text",
+          " зад"
+        ],
+        [
+          "text",
+          "ать"
+        ],
+        [
+          "text",
+          " другой"
+        ],
+        [
+          "text",
+          " вопрос"
+        ],
+        [
+          "text",
+          " или"
+        ],
+        [
+          "text",
+          " предостав"
+        ],
+        [
+          "text",
+          "ить"
+        ],
+        [
+          "text",
+          " больше"
+        ],
+        [
+          "text",
+          " конт"
+        ],
+        [
+          "text",
+          "ек"
+        ],
+        [
+          "text",
+          "ста"
+        ],
+        [
+          "text",
+          "."
+        ],
+        [
+          "text",
+          " ["
+        ],
+        [
+          "text",
+          "ис"
+        ],
+        [
+          "text",
+          "след"
+        ],
+        [
+          "text",
+          "ование"
+        ],
+        [
+          "text",
+          " v"
+        ],
+        [
+          "text",
+          "1"
+        ],
+        [
+          "text",
+          "]"
+        ],
+        [
+          "done",
+          "87dce5d3b74346138a32b5ea02357672"
+        ]
+      ],
+      "answer": "Информация о точной дате появления мобильного клиента NimbusDesk не найдена. Попробуйте задать другой вопрос или предоставить больше контекста. [исследование v1]",
+      "trace": {
+        "id": "87dce5d3b74346138a32b5ea02357672",
+        "state": "done",
+        "config": "candidate",
+        "trace": [
+          {
+            "stage": "history",
+            "count": 0,
+            "seconds": 0.0035923340037697926
+          },
+          {
+            "stage": "memory",
+            "versions": [],
+            "seconds": 1.1848656259971904
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": false,
+            "input": {
+              "question": "Назови точную дату появления мобильного клиента NimbusDesk.",
+              "previous_questions": [],
+              "current_memory": [],
+              "results": []
+            },
+            "first_content_s": null,
+            "usage": {
+              "prompt_tokens": 474,
+              "completion_tokens": 25,
+              "total_tokens": 499
+            },
+            "status": "ok",
+            "seconds": 17.84863659200346
+          },
+          {
+            "stage": "tool",
+            "name": "search_knowledge",
+            "args": [
+              "дата появления мобильного клиента NimbusDesk"
+            ],
+            "result": {
+              "error": "Неверный формат аргументов"
+            },
+            "seconds": 1.570799940964207e-05
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": false,
+            "input": {
+              "question": "Назови точную дату появления мобильного клиента NimbusDesk.",
+              "previous_questions": [],
+              "current_memory": [],
+              "results": [
+                {
+                  "tool": "search_knowledge",
+                  "result": {
+                    "error": "Неверный формат аргументов"
+                  }
+                }
+              ]
+            },
+            "first_content_s": null,
+            "usage": {
+              "prompt_tokens": 499,
+              "completion_tokens": 12,
+              "total_tokens": 511
+            },
+            "status": "ok",
+            "seconds": 8.75984392099781
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": true,
+            "input": {
+              "question": "Назови точную дату появления мобильного клиента NimbusDesk.",
+              "previous_questions": [],
+              "current_memory": [],
+              "results": [
+                {
+                  "tool": "search_knowledge",
+                  "result": {
+                    "error": "Неверный формат аргументов"
+                  }
+                }
+              ]
+            },
+            "first_content_s": 5.140638044002117,
+            "usage": {
+              "prompt_tokens": 305,
+              "completion_tokens": 48,
+              "total_tokens": 353
+            },
+            "status": "ok",
+            "seconds": 17.120884882999235
+          },
+          {
+            "stage": "finish",
+            "state": "done",
+            "reason": null,
+            "ttft": 32.94064776600135,
+            "seconds": 44.91890264600079
+          }
+        ]
+      },
+      "checks": {
+        "completed": true,
+        "required_tools": true,
+        "expected_sources_retrieved": true
+      }
+    }
+  ],
+  "after": {
+    "new_tickets": [],
+    "memory": []
+  }
+}

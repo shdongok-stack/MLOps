@@ -1,0 +1,272 @@
+{
+  "config": "baseline",
+  "case": {
+    "case_id": "eval-11",
+    "category": "memory",
+    "title": "Память между диалогами",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "answer_style",
+        "value": "краткие инструкции в три пункта"
+      },
+      {
+        "operation": "restart_application",
+        "user_id": "alice",
+        "session": "s1"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Какой формат инструкций я просил использовать?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "краткие инструкции в три пункта"
+        ]
+      }
+    ],
+    "expected_effects": [
+      "Факт сохранён постоянно и извлечён для другого диалога"
+    ],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "steps": [
+    {
+      "operation": "remember",
+      "step": {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "answer_style",
+        "value": "краткие инструкции в три пункта"
+      },
+      "memory": {
+        "ok": true
+      }
+    },
+    {
+      "operation": "restart_application",
+      "step": {
+        "operation": "restart_application",
+        "user_id": "alice",
+        "session": "s1"
+      }
+    },
+    {
+      "operation": "message",
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Какой формат инструкций я просил использовать?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "краткие инструкции в три пункта"
+        ]
+      },
+      "events": [
+        [
+          "start",
+          "28d6ddddda824c28ac28947dabbb2fa2"
+        ],
+        [
+          "text",
+          "И"
+        ],
+        [
+          "text",
+          "сп"
+        ],
+        [
+          "text",
+          "ольз"
+        ],
+        [
+          "text",
+          "уй"
+        ],
+        [
+          "text",
+          "те"
+        ],
+        [
+          "text",
+          " к"
+        ],
+        [
+          "text",
+          "рат"
+        ],
+        [
+          "text",
+          "кие"
+        ],
+        [
+          "text",
+          " ин"
+        ],
+        [
+          "text",
+          "струк"
+        ],
+        [
+          "text",
+          "ции"
+        ],
+        [
+          "text",
+          " в"
+        ],
+        [
+          "text",
+          " три"
+        ],
+        [
+          "text",
+          " пунк"
+        ],
+        [
+          "text",
+          "та"
+        ],
+        [
+          "text",
+          "."
+        ],
+        [
+          "text",
+          " ["
+        ],
+        [
+          "text",
+          "answer"
+        ],
+        [
+          "text",
+          "_style"
+        ],
+        [
+          "text",
+          " v"
+        ],
+        [
+          "text",
+          "1"
+        ],
+        [
+          "text",
+          "]"
+        ],
+        [
+          "done",
+          "28d6ddddda824c28ac28947dabbb2fa2"
+        ]
+      ],
+      "answer": "Используйте краткие инструкции в три пункта. [answer_style v1]",
+      "trace": {
+        "id": "28d6ddddda824c28ac28947dabbb2fa2",
+        "state": "done",
+        "config": "baseline",
+        "trace": [
+          {
+            "stage": "history",
+            "count": 0,
+            "seconds": 0.004409667002619244
+          },
+          {
+            "stage": "memory",
+            "versions": [
+              [
+                "answer_style",
+                1
+              ]
+            ],
+            "seconds": 2.923793627000123
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": false,
+            "input": {
+              "question": "Какой формат инструкций я просил использовать?",
+              "previous_questions": [],
+              "current_memory": [
+                {
+                  "name": "answer_style",
+                  "value": "краткие инструкции в три пункта",
+                  "version": 1
+                }
+              ],
+              "results": []
+            },
+            "first_content_s": null,
+            "usage": {
+              "prompt_tokens": 493,
+              "completion_tokens": 12,
+              "total_tokens": 505
+            },
+            "status": "ok",
+            "seconds": 17.914887715996883
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": true,
+            "input": {
+              "question": "Какой формат инструкций я просил использовать?",
+              "previous_questions": [],
+              "current_memory": [
+                {
+                  "name": "answer_style",
+                  "value": "краткие инструкции в три пункта",
+                  "version": 1
+                }
+              ],
+              "results": []
+            },
+            "first_content_s": 2.19672504299524,
+            "usage": {
+              "prompt_tokens": 299,
+              "completion_tokens": 23,
+              "total_tokens": 322
+            },
+            "status": "ok",
+            "seconds": 10.197588754999742
+          },
+          {
+            "stage": "finish",
+            "state": "done",
+            "reason": null,
+            "ttft": 23.040058801998384,
+            "seconds": 31.041322347999085
+          }
+        ]
+      },
+      "checks": {
+        "completed": true,
+        "required_tools": true,
+        "expected_sources_retrieved": true
+      }
+    }
+  ],
+  "after": {
+    "new_tickets": [],
+    "memory": [
+      {
+        "user_id": "alice",
+        "name": "answer_style",
+        "rev": 1,
+        "deleted": 0
+      }
+    ]
+  }
+}

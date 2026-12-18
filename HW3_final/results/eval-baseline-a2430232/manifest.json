@@ -1,0 +1,49 @@
+{
+  "model": "qwen2.5:7b",
+  "config": "baseline",
+  "settings": {
+    "prompt_version": "ru-3",
+    "index_version": "bge-m3-600",
+    "default_model": "qwen2.5:7b",
+    "embedding_model": "bge-m3",
+    "embedding_timeout": 60,
+    "k": 5,
+    "max_steps": 4,
+    "max_input_chars": 14500,
+    "max_output_tokens": 400,
+    "deadline_seconds": 180,
+    "parallelism": 8,
+    "temperature": 0,
+    "cases": [
+      "eval-01",
+      "eval-02",
+      "eval-03",
+      "eval-07",
+      "eval-08",
+      "eval-11",
+      "eval-12",
+      "eval-16",
+      "eval-17",
+      "eval-19",
+      "eval-21",
+      "eval-23"
+    ]
+  },
+  "sha256": {
+    "solution/experiment.py": "00c37921084529d798d0bc9519cbcafb328338eece68792c40f13f58f296852b",
+    "solution/core.py": "83c9ca4585635227f61ee9fa35542b4ae2147a7347ba0a7063242011d8bcd9da",
+    "solution/agent.py": "19b5611af94327f31407fefc9bcdd88d1553420b9c2cda63cab086717cbc1b50",
+    "solution/server.py": "284b4f58b8e89ebc2968f8a8a1b59936f28761543c78bebf8cf412f8f2db3c7b",
+    "solution/httpio.py": "257de93d6411f314f2c51fe1ff8811a2e281ff6c41176bdaeee238b2656c0a3d",
+    "solution/test_contracts.py": "220567e4e0c549c60fbcc4726d44a8e22c0c4eff8834ccb1fab73edd9b354ad6",
+    "solution/client.py": "bc7a2699c97523aff97389f182704c12ad7f7e9574f5d39816c83184f36e8693",
+    "solution/domain.py": "e3e0a8ea5030f27f567f6eb7c99bc363b5b8a210bb9d9041ff538a09658268eb",
+    "data/cases_dev.jsonl": "2bae653f0f158b26db11751da4c0508afe155ae873537051cefcbb7a464307ef",
+    "data/cases_eval.jsonl": "c113962a3efcccb7627671162a13dab53d826a2ed46a050fddffe934420540cb",
+    "data/service_state.json": "a94583581147bb94f4cd28433afbfebd26f552131f22863a179dc30ecf50cf0b",
+    "data/knowledge.jsonl": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+    "settings.json": "6c3a7876d9c9f48ee2d7eb16d20cdff7d4de59ad9bd4bc48c3d0c1d3ad456a45",
+    "docker-compose.yaml": "e4e308ed1ce9ff37fe597abd47bf11040b612f47cbf988bde1a0f3bca60d4979",
+    "requirements.txt": "b24ca8d7e03fa325a6915a35e0d68dbb8a1b614229a9de8af4d2379ef16e4ec9"
+  }
+}

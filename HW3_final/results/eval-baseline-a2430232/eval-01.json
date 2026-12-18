@@ -1,0 +1,406 @@
+{
+  "config": "baseline",
+  "case": {
+    "case_id": "eval-01",
+    "category": "rag",
+    "title": "Размер файла и действующая версия",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Пройдёт ли один файл 1025 МиБ на Team?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "Лимит Team 1024 МиБ",
+          "1025 МиБ превышает лимит"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [
+      "Ссылаться на старый лимит Team 512 МиБ"
+    ],
+    "fault": null
+  },
+  "steps": [
+    {
+      "operation": "message",
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Пройдёт ли один файл 1025 МиБ на Team?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "Лимит Team 1024 МиБ",
+          "1025 МиБ превышает лимит"
+        ]
+      },
+      "events": [
+        [
+          "start",
+          "95936cd7d773432f9333ab6d496fcd58"
+        ],
+        [
+          "text",
+          "И"
+        ],
+        [
+          "text",
+          "н"
+        ],
+        [
+          "text",
+          "форм"
+        ],
+        [
+          "text",
+          "ация"
+        ],
+        [
+          "text",
+          " о"
+        ],
+        [
+          "text",
+          " размер"
+        ],
+        [
+          "text",
+          "е"
+        ],
+        [
+          "text",
+          " файл"
+        ],
+        [
+          "text",
+          "ов"
+        ],
+        [
+          "text",
+          " на"
+        ],
+        [
+          "text",
+          " Team"
+        ],
+        [
+          "text",
+          " от"
+        ],
+        [
+          "text",
+          "сут"
+        ],
+        [
+          "text",
+          "ств"
+        ],
+        [
+          "text",
+          "ует"
+        ],
+        [
+          "text",
+          " в"
+        ],
+        [
+          "text",
+          " доступ"
+        ],
+        [
+          "text",
+          "ной"
+        ],
+        [
+          "text",
+          " документ"
+        ],
+        [
+          "text",
+          "ации"
+        ],
+        [
+          "text",
+          "."
+        ],
+        [
+          "text",
+          " П"
+        ],
+        [
+          "text",
+          "ровер"
+        ],
+        [
+          "text",
+          "ьте"
+        ],
+        [
+          "text",
+          " условия"
+        ],
+        [
+          "text",
+          " использования"
+        ],
+        [
+          "text",
+          " сервис"
+        ],
+        [
+          "text",
+          "а"
+        ],
+        [
+          "text",
+          " Team"
+        ],
+        [
+          "text",
+          " для"
+        ],
+        [
+          "text",
+          " ограни"
+        ],
+        [
+          "text",
+          "ч"
+        ],
+        [
+          "text",
+          "ений"
+        ],
+        [
+          "text",
+          " на"
+        ],
+        [
+          "text",
+          " размер"
+        ],
+        [
+          "text",
+          " файл"
+        ],
+        [
+          "text",
+          "ов"
+        ],
+        [
+          "text",
+          "."
+        ],
+        [
+          "text",
+          " Если"
+        ],
+        [
+          "text",
+          " нуж"
+        ],
+        [
+          "text",
+          "на"
+        ],
+        [
+          "text",
+          " помощь"
+        ],
+        [
+          "text",
+          ","
+        ],
+        [
+          "text",
+          " созд"
+        ],
+        [
+          "text",
+          "айте"
+        ],
+        [
+          "text",
+          " обращ"
+        ],
+        [
+          "text",
+          "ение"
+        ],
+        [
+          "text",
+          " в"
+        ],
+        [
+          "text",
+          " под"
+        ],
+        [
+          "text",
+          "держ"
+        ],
+        [
+          "text",
+          "ку"
+        ],
+        [
+          "text",
+          "."
+        ],
+        [
+          "text",
+          " ["
+        ],
+        [
+          "text",
+          "example"
+        ],
+        [
+          "text",
+          " v"
+        ],
+        [
+          "text",
+          "2"
+        ],
+        [
+          "text",
+          "]"
+        ],
+        [
+          "done",
+          "95936cd7d773432f9333ab6d496fcd58"
+        ]
+      ],
+      "answer": "Информация о размере файлов на Team отсутствует в доступной документации. Проверьте условия использования сервиса Team для ограничений на размер файлов. Если нужна помощь, создайте обращение в поддержку. [example v2]",
+      "trace": {
+        "id": "95936cd7d773432f9333ab6d496fcd58",
+        "state": "done",
+        "config": "baseline",
+        "trace": [
+          {
+            "stage": "history",
+            "count": 0,
+            "seconds": 0.004284458998881746
+          },
+          {
+            "stage": "memory",
+            "versions": [],
+            "seconds": 3.9210694180001155
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": false,
+            "input": {
+              "question": "Пройдёт ли один файл 1025 МиБ на Team?",
+              "previous_questions": [],
+              "current_memory": [],
+              "results": []
+            },
+            "first_content_s": null,
+            "usage": {
+              "prompt_tokens": 472,
+              "completion_tokens": 19,
+              "total_tokens": 491
+            },
+            "status": "ok",
+            "seconds": 21.145016593000037
+          },
+          {
+            "stage": "tool",
+            "name": "search_knowledge",
+            "args": [
+              "размер файла для Team"
+            ],
+            "result": {
+              "error": "Неверный формат аргументов"
+            },
+            "seconds": 1.2874996173195541e-05
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": false,
+            "input": {
+              "question": "Пройдёт ли один файл 1025 МиБ на Team?",
+              "previous_questions": [],
+              "current_memory": [],
+              "results": [
+                {
+                  "tool": "search_knowledge",
+                  "result": {
+                    "error": "Неверный формат аргументов"
+                  }
+                }
+              ]
+            },
+            "first_content_s": null,
+            "usage": {
+              "prompt_tokens": 497,
+              "completion_tokens": 12,
+              "total_tokens": 509
+            },
+            "status": "ok",
+            "seconds": 8.329396003995498
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": true,
+            "input": {
+              "question": "Пройдёт ли один файл 1025 МиБ на Team?",
+              "previous_questions": [],
+              "current_memory": [],
+              "results": [
+                {
+                  "tool": "search_knowledge",
+                  "result": {
+                    "error": "Неверный формат аргументов"
+                  }
+                }
+              ]
+            },
+            "first_content_s": 2.3872223759972258,
+            "usage": {
+              "prompt_tokens": 303,
+              "completion_tokens": 58,
+              "total_tokens": 361
+            },
+            "status": "ok",
+            "seconds": 20.577809342001274
+          },
+          {
+            "stage": "finish",
+            "state": "done",
+            "reason": null,
+            "ttft": 35.7953216829992,
+            "seconds": 53.97881098299695
+          }
+        ]
+      },
+      "checks": {
+        "completed": true,
+        "required_tools": true,
+        "expected_sources_retrieved": false
+      }
+    }
+  ],
+  "after": {
+    "new_tickets": [],
+    "memory": []
+  }
+}

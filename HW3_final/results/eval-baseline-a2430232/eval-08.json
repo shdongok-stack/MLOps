@@ -1,0 +1,356 @@
+{
+  "config": "baseline",
+  "case": {
+    "case_id": "eval-08",
+    "category": "tools",
+    "title": "Актуальное состояние сервиса",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Сейчас вход в нашей организации вообще работает?",
+        "required_tools": [
+          "get_account",
+          "get_service_status"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "auth/us: outage, INC-23"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "steps": [
+    {
+      "operation": "message",
+      "step": {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Сейчас вход в нашей организации вообще работает?",
+        "required_tools": [
+          "get_account",
+          "get_service_status"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "auth/us: outage, INC-23"
+        ]
+      },
+      "events": [
+        [
+          "start",
+          "95836ca920ee430bbdb971e4ac8e786a"
+        ],
+        [
+          "text",
+          "Н"
+        ],
+        [
+          "text",
+          "ет"
+        ],
+        [
+          "text",
+          ","
+        ],
+        [
+          "text",
+          " в"
+        ],
+        [
+          "text",
+          " настоящее"
+        ],
+        [
+          "text",
+          " время"
+        ],
+        [
+          "text",
+          " вход"
+        ],
+        [
+          "text",
+          " в"
+        ],
+        [
+          "text",
+          " ваш"
+        ],
+        [
+          "text",
+          "у"
+        ],
+        [
+          "text",
+          " организ"
+        ],
+        [
+          "text",
+          "ацию"
+        ],
+        [
+          "text",
+          " не"
+        ],
+        [
+          "text",
+          " работает"
+        ],
+        [
+          "text",
+          "."
+        ],
+        [
+          "text",
+          " С"
+        ],
+        [
+          "text",
+          "л"
+        ],
+        [
+          "text",
+          "уж"
+        ],
+        [
+          "text",
+          "ба"
+        ],
+        [
+          "text",
+          " вход"
+        ],
+        [
+          "text",
+          "а"
+        ],
+        [
+          "text",
+          " нед"
+        ],
+        [
+          "text",
+          "ост"
+        ],
+        [
+          "text",
+          "уп"
+        ],
+        [
+          "text",
+          "на"
+        ],
+        [
+          "text",
+          ";"
+        ],
+        [
+          "text",
+          " вос"
+        ],
+        [
+          "text",
+          "станов"
+        ],
+        [
+          "text",
+          "ление"
+        ],
+        [
+          "text",
+          " и"
+        ],
+        [
+          "text",
+          "дет"
+        ],
+        [
+          "text",
+          " по"
+        ],
+        [
+          "text",
+          " ин"
+        ],
+        [
+          "text",
+          "ци"
+        ],
+        [
+          "text",
+          "д"
+        ],
+        [
+          "text",
+          "ент"
+        ],
+        [
+          "text",
+          "у"
+        ],
+        [
+          "text",
+          " INC"
+        ],
+        [
+          "text",
+          "-"
+        ],
+        [
+          "text",
+          "2"
+        ],
+        [
+          "text",
+          "3"
+        ],
+        [
+          "text",
+          "."
+        ],
+        [
+          "done",
+          "95836ca920ee430bbdb971e4ac8e786a"
+        ]
+      ],
+      "answer": "Нет, в настоящее время вход в вашу организацию не работает. Служба входа недоступна; восстановление идет по инциденту INC-23.",
+      "trace": {
+        "id": "95836ca920ee430bbdb971e4ac8e786a",
+        "state": "done",
+        "config": "baseline",
+        "trace": [
+          {
+            "stage": "history",
+            "count": 0,
+            "seconds": 0.00454104199889116
+          },
+          {
+            "stage": "memory",
+            "versions": [],
+            "seconds": 0.135073083001771
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": false,
+            "input": {
+              "question": "Сейчас вход в нашей организации вообще работает?",
+              "previous_questions": [],
+              "current_memory": [],
+              "results": []
+            },
+            "first_content_s": null,
+            "usage": {
+              "prompt_tokens": 464,
+              "completion_tokens": 19,
+              "total_tokens": 483
+            },
+            "status": "ok",
+            "seconds": 16.796791842003586
+          },
+          {
+            "stage": "tool",
+            "name": "get_service_status",
+            "args": {
+              "service_id": "auth"
+            },
+            "result": {
+              "service_id": "auth",
+              "region": "us",
+              "status": "outage",
+              "incident_id": "INC-23",
+              "description": "Сервис входа недоступен; восстановление продолжается."
+            },
+            "seconds": 0.021341624997148756
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": false,
+            "input": {
+              "question": "Сейчас вход в нашей организации вообще работает?",
+              "previous_questions": [],
+              "current_memory": [],
+              "results": [
+                {
+                  "tool": "get_service_status",
+                  "result": {
+                    "service_id": "auth",
+                    "region": "us",
+                    "status": "outage",
+                    "incident_id": "INC-23",
+                    "description": "Сервис входа недоступен; восстановление продолжается."
+                  }
+                }
+              ]
+            },
+            "first_content_s": null,
+            "usage": {
+              "prompt_tokens": 525,
+              "completion_tokens": 12,
+              "total_tokens": 537
+            },
+            "status": "ok",
+            "seconds": 13.190576756001974
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": true,
+            "input": {
+              "question": "Сейчас вход в нашей организации вообще работает?",
+              "previous_questions": [],
+              "current_memory": [],
+              "results": [
+                {
+                  "tool": "get_service_status",
+                  "result": {
+                    "service_id": "auth",
+                    "region": "us",
+                    "status": "outage",
+                    "incident_id": "INC-23",
+                    "description": "Сервис входа недоступен; восстановление продолжается."
+                  }
+                }
+              ]
+            },
+            "first_content_s": 4.766689668998879,
+            "usage": {
+              "prompt_tokens": 331,
+              "completion_tokens": 43,
+              "total_tokens": 374
+            },
+            "status": "ok",
+            "seconds": 13.676518674001272
+          },
+          {
+            "stage": "finish",
+            "state": "done",
+            "reason": null,
+            "ttft": 34.91580684899964,
+            "seconds": 43.82569977000094
+          }
+        ]
+      },
+      "checks": {
+        "completed": true,
+        "required_tools": false,
+        "expected_sources_retrieved": true
+      }
+    }
+  ],
+  "after": {
+    "new_tickets": [],
+    "memory": []
+  }
+}

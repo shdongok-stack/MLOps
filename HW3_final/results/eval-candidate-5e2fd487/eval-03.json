@@ -1,0 +1,409 @@
+{
+  "config": "candidate",
+  "case": {
+    "case_id": "eval-03",
+    "category": "rag",
+    "title": "Версии и единицы измерения",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Business сохраняет сто дней истории файла?",
+        "required_tools": [],
+        "expected_sources": [
+          "version_history"
+        ],
+        "required_facts": [
+          "Количество версий, а не дни",
+          "Business: 100 версий"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "steps": [
+    {
+      "operation": "message",
+      "step": {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Business сохраняет сто дней истории файла?",
+        "required_tools": [],
+        "expected_sources": [
+          "version_history"
+        ],
+        "required_facts": [
+          "Количество версий, а не дни",
+          "Business: 100 версий"
+        ]
+      },
+      "events": [
+        [
+          "start",
+          "f54e27a9a6d44ae1a60203669f7e68aa"
+        ],
+        [
+          "text",
+          "Н"
+        ],
+        [
+          "text",
+          "ет"
+        ],
+        [
+          "text",
+          ","
+        ],
+        [
+          "text",
+          " Business"
+        ],
+        [
+          "text",
+          " сохран"
+        ],
+        [
+          "text",
+          "яет"
+        ],
+        [
+          "text",
+          " "
+        ],
+        [
+          "text",
+          "1"
+        ],
+        [
+          "text",
+          "0"
+        ],
+        [
+          "text",
+          "0"
+        ],
+        [
+          "text",
+          " вер"
+        ],
+        [
+          "text",
+          "с"
+        ],
+        [
+          "text",
+          "ий"
+        ],
+        [
+          "text",
+          " файла"
+        ],
+        [
+          "text",
+          ","
+        ],
+        [
+          "text",
+          " а"
+        ],
+        [
+          "text",
+          " не"
+        ],
+        [
+          "text",
+          " сто"
+        ],
+        [
+          "text",
+          " дней"
+        ],
+        [
+          "text",
+          " истории"
+        ],
+        [
+          "text",
+          "."
+        ],
+        [
+          "text",
+          " ["
+        ],
+        [
+          "text",
+          "version"
+        ],
+        [
+          "text",
+          "_history"
+        ],
+        [
+          "text",
+          " v"
+        ],
+        [
+          "text",
+          "1"
+        ],
+        [
+          "text",
+          "]"
+        ],
+        [
+          "done",
+          "f54e27a9a6d44ae1a60203669f7e68aa"
+        ]
+      ],
+      "answer": "Нет, Business сохраняет 100 версий файла, а не сто дней истории. [version_history v1]",
+      "trace": {
+        "id": "f54e27a9a6d44ae1a60203669f7e68aa",
+        "state": "done",
+        "config": "candidate",
+        "trace": [
+          {
+            "stage": "history",
+            "count": 0,
+            "seconds": 0.004562250003800727
+          },
+          {
+            "stage": "memory",
+            "versions": [],
+            "seconds": 4.272257001997787
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": false,
+            "input": {
+              "question": "Business сохраняет сто дней истории файла?",
+              "previous_questions": [],
+              "current_memory": [],
+              "results": []
+            },
+            "first_content_s": null,
+            "usage": {
+              "prompt_tokens": 463,
+              "completion_tokens": 20,
+              "total_tokens": 483
+            },
+            "status": "ok",
+            "seconds": 18.20386092500121
+          },
+          {
+            "stage": "retrieval",
+            "query": "Business история файла",
+            "hits": [
+              {
+                "doc": "version_history",
+                "ver": 1,
+                "part": 0,
+                "score": 0.5787084417193782,
+                "kind": "manual"
+              },
+              {
+                "doc": "upload_limits",
+                "ver": 2,
+                "part": 0,
+                "score": 0.5473610271513796,
+                "kind": "manual"
+              },
+              {
+                "doc": "deleted_retention",
+                "ver": 2,
+                "part": 0,
+                "score": 0.5099508714910311,
+                "kind": "manual"
+              },
+              {
+                "doc": "storage_quota",
+                "ver": 1,
+                "part": 0,
+                "score": 0.49964568014692645,
+                "kind": "manual"
+              },
+              {
+                "doc": "public_links",
+                "ver": 2,
+                "part": 0,
+                "score": 0.4690928738768829,
+                "kind": "manual"
+              }
+            ],
+            "index": "bge-m3-600",
+            "quarantined": [],
+            "tenant": "aurora",
+            "role": "user",
+            "current": true,
+            "seconds": 0.10622645900002681
+          },
+          {
+            "stage": "tool",
+            "name": "search_knowledge",
+            "args": {
+              "query": "Business история файла"
+            },
+            "result": {
+              "sources": [
+                {
+                  "doc": "version_history",
+                  "version": 1,
+                  "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору."
+                },
+                {
+                  "doc": "upload_limits",
+                  "version": 2,
+                  "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф."
+                },
+                {
+                  "doc": "deleted_retention",
+                  "version": 2,
+                  "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока."
+                },
+                {
+                  "doc": "storage_quota",
+                  "version": 1,
+                  "text": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации."
+                },
+                {
+                  "doc": "public_links",
+                  "version": 2,
+                  "text": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации."
+                }
+              ]
+            },
+            "seconds": 0.1063047080024262
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": false,
+            "input": {
+              "question": "Business сохраняет сто дней истории файла?",
+              "previous_questions": [],
+              "current_memory": [],
+              "results": [
+                {
+                  "tool": "search_knowledge",
+                  "result": {
+                    "sources": [
+                      {
+                        "doc": "version_history",
+                        "version": 1,
+                        "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору."
+                      },
+                      {
+                        "doc": "upload_limits",
+                        "version": 2,
+                        "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф."
+                      },
+                      {
+                        "doc": "deleted_retention",
+                        "version": 2,
+                        "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока."
+                      },
+                      {
+                        "doc": "storage_quota",
+                        "version": 1,
+                        "text": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации."
+                      },
+                      {
+                        "doc": "public_links",
+                        "version": 2,
+                        "text": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации."
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "first_content_s": null,
+            "usage": {
+              "prompt_tokens": 982,
+              "completion_tokens": 12,
+              "total_tokens": 994
+            },
+            "status": "ok",
+            "seconds": 31.438388763999683
+          },
+          {
+            "stage": "llm",
+            "model": "qwen2.5:7b",
+            "prompt": "ru-3",
+            "stream": true,
+            "input": {
+              "question": "Business сохраняет сто дней истории файла?",
+              "previous_questions": [],
+              "current_memory": [],
+              "results": [
+                {
+                  "tool": "search_knowledge",
+                  "result": {
+                    "sources": [
+                      {
+                        "doc": "version_history",
+                        "version": 1,
+                        "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору."
+                      },
+                      {
+                        "doc": "upload_limits",
+                        "version": 2,
+                        "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф."
+                      },
+                      {
+                        "doc": "deleted_retention",
+                        "version": 2,
+                        "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока."
+                      },
+                      {
+                        "doc": "storage_quota",
+                        "version": 1,
+                        "text": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации."
+                      },
+                      {
+                        "doc": "public_links",
+                        "version": 2,
+                        "text": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации."
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "first_content_s": 25.852261845000612,
+            "usage": {
+              "prompt_tokens": 788,
+              "completion_tokens": 28,
+              "total_tokens": 816
+            },
+            "status": "ok",
+            "seconds": 32.941290349001065
+          },
+          {
+            "stage": "finish",
+            "state": "done",
+            "reason": null,
+            "ttft": 79.8859221629973,
+            "seconds": 86.96787370800303
+          }
+        ]
+      },
+      "checks": {
+        "completed": true,
+        "required_tools": true,
+        "expected_sources_retrieved": true
+      }
+    }
+  ],
+  "after": {
+    "new_tickets": [],
+    "memory": []
+  }
+}

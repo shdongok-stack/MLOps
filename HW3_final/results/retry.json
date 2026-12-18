@@ -1,0 +1,42 @@
+{
+  "proposal": "b769368f07cf4c5bae201396bdd16dc6",
+  "confirmations": [
+    {
+      "service_id": "upload",
+      "subject": "Загрузка",
+      "description": "Долгая загрузка файла",
+      "ticket_id": "T46c6fa057557",
+      "status": "open",
+      "priority": "P3",
+      "user_id": "alice",
+      "tenant_id": "aurora",
+      "attempts": [
+        {
+          "status": "TimeoutError",
+          "seconds": 10.012584415999982
+        },
+        {
+          "status": "ok",
+          "seconds": 0.01275076799998942
+        }
+      ]
+    },
+    {
+      "service_id": "upload",
+      "subject": "Загрузка",
+      "description": "Долгая загрузка файла",
+      "ticket_id": "T46c6fa057557",
+      "status": "open",
+      "priority": "P3",
+      "user_id": "alice",
+      "tenant_id": "aurora",
+      "attempts": [
+        {
+          "status": "ok",
+          "seconds": 0.006097566999983428
+        }
+      ]
+    }
+  ],
+  "new_tickets": 1
+}
